@@ -9,6 +9,9 @@ BepInEx is a general purpose framework for Unity modding. This is a BepInEx pack
 
 ## Nothing has changed in-game after I installed this!
 
+> [!IMPORTANT]\
+> At present, Steam users must switch to the `kickstarteralphabacker` beta branch to use this BepInEx pack!
+
 Aside from the console window opening up on Windows and some Linux systems, **this pack doesn't make any noticeable changes in-game by itself**. This pack simply loads BepInEx plugins and patchers, and it is up to _them_ to make changes to your game!
 
 So, if you haven't yet actually installed any mods, BepInEx is probably working fine. Especially if you see the console window opening up, otherwise you can verify this by checking the `LogOutput.log` file which should have been generated in your `BepInEx` folder.
