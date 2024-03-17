@@ -20,7 +20,7 @@ If BepInEx itself seems to be working, but you have installed mods which aren't 
 - [BepInEx loads, but none of my mods are working!](#bepinex-loads-but-none-of-my-mods-are-working)
 - [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
 
-## BepInEx loads, but **none** of my mods are working!
+## BepInEx loads, but none of my mods are working!
 
 First things first, make sure you actually installed the mods to the right place. Refer to the [Installing mods](https://github.com/toebeann/BepInEx.ChainedEchoes#installing-mods) section of the [README](https://github.com/toebeann/BepInEx.ChainedEchoes/blob/main/README.md#installing-mods) for details.
 
