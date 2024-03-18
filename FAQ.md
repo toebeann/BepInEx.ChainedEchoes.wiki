@@ -12,21 +12,44 @@ BepInEx is a general purpose framework for Unity modding. This is a BepInEx pack
 > [!IMPORTANT]\
 > At present, Steam users must switch to the `kickstarteralphabacker` beta branch to use this BepInEx pack!
 
-Aside from the console window opening up on Windows and some Linux systems, **this pack doesn't make any noticeable changes in-game by itself**. This pack simply loads BepInEx plugins and patchers, and it is up to _them_ to make changes to your game!
+**This pack doesn't make any noticeable changes in-game by itself**. This pack simply loads BepInEx plugins and patchers, and it is up to _them_ to make changes to your game!
 
-So, if you haven't yet actually installed any mods, BepInEx is probably working fine. Especially if you see the console window opening up, otherwise you can verify this by checking the `LogOutput.log` file which should have been generated in your `BepInEx` folder.
+So, if you haven't yet actually installed any mods, BepInEx is probably working fine. You can verify this by checking the `LogOutput.log` file which should have been generated in your `BepInEx` folder.If you don't have this file, you probably didn't install it correctly, so try again, reading the installation instructions carefully.
 
-If BepInEx itself seems to be working, but you have installed mods which aren't working, see the below sections:
+If you're still having problems, see the below sections as appropriate:
+
+- [I've installed this with Vortex and it doesn't work!](#ive-installed-this-with-vortex-and-it-doesnt-work)
 - [BepInEx loads, but none of my mods are working!](#bepinex-loads-but-none-of-my-mods-are-working)
 - [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
+
+## I've installed this with Vortex and it doesn't work!
+
+1. Ensure that Vortex is up-to-date.
+   
+1. Ensure that you have the [Chained Echoes Support Vortex extension](https://www.nexusmods.com/site/mods/519) installed and that it is fully up-to-date.
+   
+1. Restart Vortex.
+   
+1. Reinstall the BepInEx pack and all enabled Chained Echoes mods with Vortex:
+   1. Go to the Vortex `Mods` tab for Chained Echoes.
+   1. At the top left select `Enabled` under `Status` to only display mods which are enabled in the list.
+   1. Press `Ctrl+A` to select all mods in the list.
+   1. Click the button labelled `Reinstall` in the bar which appears at the bottom of the list.
+   1. Click `Deploy Mods` at the top to ensure the mods have been deployed.
+
+Make sure to also check any notifications in the 🔔 icon at the top right of Vortex. If any of them are telling you to do something, you should probably do what they say.
 
 ## BepInEx loads, but none of my mods are working!
 
 First things first, make sure you actually installed the mods to the right place. Refer to the [Installing mods](https://github.com/toebeann/BepInEx.ChainedEchoes#installing-mods) section of the [README](https://github.com/toebeann/BepInEx.ChainedEchoes/blob/main/README.md#installing-mods) for details.
 
-If _none_ of your mods are working, first try restarting your computer. Genuinely, sometimes things just go wonky with computers and a reboot will fix it.
+If you are sure you have everything installed correctly:
 
-Otherwise, refer to the below section: [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
+1. Windows users: Make sure you launch the game from Steam, Epic or whatever platform you own it with. Launching via the .exe directly or from a desktop shortcut will not work, unless the shortcut was created by Steam/Epic etc.
+   
+1. Try restarting your computer. Genuinely, sometimes things just go wonky with computers and a reboot will fix it.
+   
+1. Otherwise, refer to the below section: [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
 
 ## Some of my BepInEx plugins aren't working!
 
